@@ -1,9 +1,3 @@
-# repo-template
+# platform-infra-talos-endpoints
 
-contains:
-
-a editable Security Markdown file for use in Public Repo's
-
-Setting of Automatic deletion of head branches 
-<img width="802" height="115" alt="image" src="https://github.com/user-attachments/assets/36a7361f-3a40-4360-ac85-90287f4c5ef4" />
-
+This repository contains the oidc discovery document and JWKS (public signing key) for our Talos cluster issuer endpoint.  AAD uses these to verify authenticity. 
